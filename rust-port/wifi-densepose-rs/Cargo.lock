@@ -446,7 +446,7 @@ dependencies = [
  "memmap2",
  "num-traits",
  "num_cpus",
- "rand 0.8.5",
+ "rand 0.8.6",
  "rand_distr 0.4.3",
  "rayon",
  "safetensors 0.4.5",
@@ -2469,9 +2469,9 @@ dependencies = [
 
 [[package]]
 name = "rand"
-version = "0.8.5"
+version = "0.8.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "34af8d1a0e25924bc5b7c43c079c942339d8f0a8b57c39049bef581b46327404"
+checksum = "5ca0ecfa931c29007047d1bc58e623ab12e5590e8c7cc53200d5202b69266d8a"
 dependencies = [
  "libc",
  "rand_chacha 0.3.1",
@@ -2533,7 +2533,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32cb0b9bc82b0a0876c2dd994a7e7a2683d3e7390ca40e6886785ef0c7e3ee31"
 dependencies = [
  "num-traits",
- "rand 0.8.5",
+ "rand 0.8.6",
 ]
 
 [[package]]
@@ -2819,7 +2819,7 @@ version = "2.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cb4233c1cecd0ea826d95b787065b398489328885042247ff5ffcbb774e864ff"
 dependencies = [
- "rand 0.8.5",
+ "rand 0.8.6",
  "rayon",
  "serde",
  "thiserror 1.0.69",
@@ -2849,7 +2849,7 @@ dependencies = [
  "ndarray 0.16.1",
  "once_cell",
  "parking_lot",
- "rand 0.8.5",
+ "rand 0.8.6",
  "rand_distr 0.4.3",
  "rkyv",
  "serde",
@@ -2871,7 +2871,7 @@ dependencies = [
  "ordered-float",
  "parking_lot",
  "petgraph",
- "rand 0.8.5",
+ "rand 0.8.6",
  "rayon",
  "roaring",
  "ruvector-core",
@@ -2890,7 +2890,7 @@ dependencies = [
  "dashmap",
  "getrandom 0.2.17",
  "parking_lot",
- "rand 0.8.5",
+ "rand 0.8.6",
  "serde",
  "thiserror 2.0.18",
  "tracing",
@@ -3299,7 +3299,7 @@ dependencies = [
  "lazy_static",
  "libc",
  "ndarray 0.15.6",
- "rand 0.8.5",
+ "rand 0.8.6",
  "safetensors 0.3.3",
  "thiserror 1.0.69",
  "torch-sys",
@@ -3696,7 +3696,7 @@ dependencies = [
  "http",
  "httparse",
  "log",
- "rand 0.8.5",
+ "rand 0.8.6",
  "sha1",
  "thiserror 1.0.69",
  "utf-8",
@@ -4072,11 +4072,11 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-api"
-version = "0.1.0"
+version = "0.2.0"
 
 [[package]]
 name = "wifi-densepose-cli"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "anyhow",
  "assert_cmd",
@@ -4101,11 +4101,11 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-config"
-version = "0.1.0"
+version = "0.2.0"
 
 [[package]]
 name = "wifi-densepose-core"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "async-trait",
  "chrono",
@@ -4121,11 +4121,11 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-db"
-version = "0.1.0"
+version = "0.2.0"
 
 [[package]]
 name = "wifi-densepose-hardware"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "approx",
  "byteorder",
@@ -4139,7 +4139,7 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-mat"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "anyhow",
  "approx",
@@ -4170,7 +4170,7 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-nn"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "anyhow",
  "candle-core",
@@ -4193,7 +4193,7 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-ruvector"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "ruvector-attention",
  "ruvector-attn-mincut",
@@ -4205,7 +4205,7 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-sensing-server"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "axum",
  "chrono",
@@ -4223,7 +4223,7 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-signal"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "chrono",
  "criterion",
@@ -4244,7 +4244,7 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-train"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "anyhow",
  "approx",
@@ -4282,7 +4282,7 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-vitals"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -4291,7 +4291,7 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-wasm"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "chrono",
  "console_error_panic_hook",
@@ -4313,7 +4313,7 @@ dependencies = [
 
 [[package]]
 name = "wifi-densepose-wifiscan"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "serde",
  "tokio",
